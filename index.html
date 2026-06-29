@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>bấm đi ko sao đâu</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:#00ff00;
+    font-family:Consolas,monospace;
+    text-align:center;
+}
+
+.box{
+    margin-top:80px;
+}
+
+h1{
+    color:red;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>ĐANG QUÉT THIẾT BỊ...</h1>
+
+<p id="status">Nhấn nút để bắt đầu.</p>
+
+<button onclick="scan()">Bắt đầu quét</button>
+
+</div>
+
+<script>
+
+function scan(){
+
+document.getElementById("status").innerHTML=
+`
+Đang kết nối...
+
+<br><br>
+
+Tên điện thoại: <b>Samsung Galaxy A16</b><br>
+
+Hệ điều hành: Android 15<br>
+
+Phiên bản One Ui: One Ui 7<br>
+
+RAM: 8GB<br>
+
+CPU: 8 nhân<br>
+
+Bộ nhớ: 128GB<br>
+
+Trạng thái: Đã quét thành công ✔<br><br>
+
+<b style="color;yellow;">
+yên tâm đây là troll thôi:))))))
+`;
+
+}
+
+</script>
+
+</body>
+</html>
